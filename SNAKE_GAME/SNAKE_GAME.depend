@@ -1,0 +1,31 @@
+# depslib dependency file v1.0
+1715007909 source:c:\users\emiln\onedrive\plocha\schula\pc2m\snake_game\funkce.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<conio.h>
+	"funkce.h"
+
+1715007391 c:\users\emiln\onedrive\plocha\schula\pc2m\snake_game\funkce.h
+
+1715007305 source:c:\users\emiln\onedrive\plocha\schula\pc2m\snake_game\main.c
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+	"funkce.h"
+
+1715007909 source:c:\users\emiln\onedrive\plocha\schula\pc2m\projekt\snake_game\funkce.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+	<conio.h>
+	"funkce.h"
+
+1715007391 c:\users\emiln\onedrive\plocha\schula\pc2m\projekt\snake_game\funkce.h
+
+1715007305 source:c:\users\emiln\onedrive\plocha\schula\pc2m\projekt\snake_game\main.c
+	<stdio.h>
+	<stdlib.h>
+	<windows.h>
+	"funkce.h"
+
